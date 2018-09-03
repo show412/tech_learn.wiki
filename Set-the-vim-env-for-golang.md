@@ -65,3 +65,5 @@ let g:tagbar_type_go = {
 1. 进入目录 ~/.vim/bundle 后执行命令 git clone https://github.com/scrooloose/nerdtree.git。
 2. 编辑 ~/.vimrc 文件，加入行 map <C-n> :NERDTreeToggle<CR>。如此一来，当你需要浏览目录的时候，就可以使用快捷键 <Ctrl+n> 来调出浏览窗口了。
 很好，我们来纵览一下最终战果：
+
+refer to https://github.com/Unknwon/wuwen.org/issues/7
